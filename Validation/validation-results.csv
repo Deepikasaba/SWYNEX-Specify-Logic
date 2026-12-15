@@ -1,4 +1,0 @@
-test_id,test_case,expected,observed,pass_fail,evidence
-T01,Normal input,1,1,PASS,validation_execution.xlsx – Row 2
-T02,Missing or empty input,0,0,PASS,validation_execution.xlsx – Row 3
-T03,Constraint violation,0,0,PASS,validation_execution.xlsx – Row 4
