@@ -1,0 +1,22 @@
+Logic Assumptions – Task 1
+
+1. Reset Assumption
+Reset is considered active HIGH. When reset = 1, the output is forced to 0.
+
+2. Enable Assumption
+Enable is active HIGH. The controller produces an output only when enable = 1.
+
+3. Input Assumptions
+Input A and Input B accept binary values (0 and 1).
+
+4. Output Assumption
+The output is HIGH only when reset = 0, enable = 1, input_a = 1 and input_b = 1.
+
+5. Clock Assumption
+The supplied dataset does not specify clock behavior. Therefore, the logic is treated as combinational, without assuming clocked operation.
+
+6. Invalid Input Assumption
+Missing or non-binary input values are treated as invalid and rejected. The output is forced LOW under this additional fail-safe rule.
+
+7. Limitation
+The dataset contains only 16 binary test combinations. It does not provide timing, clock frequency, propagation delay or reset recovery information.
