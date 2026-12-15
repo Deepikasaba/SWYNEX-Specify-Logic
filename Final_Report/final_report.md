@@ -1,34 +1,38 @@
-# Task 1 – Specify Logic
+# Task 01 – Specify Logic
 
-## 1. Objective
-To specify and validate the logic of a simulated digital controller.
+## 1. Project Overview
+This project focuses on specifying and validating the logic of a simulated digital controller using the supplied practice dataset.
 
-## 2. Methodology
-- Analysed the supplied practice dataset.
-- Identified input and output signals.
-- Defined the Boolean expression.
-- Created the truth table.
-- Recorded assumptions and decisions.
-- Performed validation using test cases.
+## 2. Objective
+- Understand the supplied input and output signals.
+- Define the controller logic.
+- Prepare the truth table and logic specification.
+- Record assumptions and design decisions.
+- Validate the expected outputs against observed outputs.
 
-## 3. Results
-The controller output is HIGH only when:
-- reset = 0
-- enable = 1
-- input_a = 1
-- input_b = 1
+## 3. Implementation
+The controller logic was documented using the supplied task requirements and practice data.
+
+The implementation details are available in the `Logic_Specification` and `Working_Data` folders.
 
 ## 4. Validation
-Three additional validation cases were documented:
-- Normal input
-- Missing or empty input
-- Constraint violation
+The controller logic was validated using the supplied test dataset.
 
-## 5. Limitations
-The supplied dataset does not contain clock timing,
-propagation delay or reset recovery information.
+The validation results are available in:
+- `Validation/validation-results.csv`
+- `Validation/Evidence/`
 
-## 6. Conclusion
-The digital controller logic was specified,
-documented and validated against the available
-practice dataset.
+## 5. Assumptions and Limitations
+All assumptions and design decisions are documented in `Working_Data/logic_assumptions.txt`.
+
+The implementation is limited to the supplied simulated controller requirements and practice dataset.
+
+## 6. Deliverables
+- Logic specification
+- Truth table
+- Working dataset
+- Validation results
+- Validation evidence
+
+## 7. Conclusion
+The task demonstrates the specification and validation of a simulated digital controller using the provided inputs, expected outputs, and validation dataset.
